@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Apex Travel Disruption Concierge",
+  "description": "Autonomous AI travel disruption concierge that detects flight cancellations, missed connections, and hotel changes in real time, auto-rebooks itineraries within card policy limits, and issues digital vouchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
